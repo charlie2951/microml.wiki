@@ -1,4 +1,4 @@
-# Jypyter Notebook script to train MLP sinewave locally and save the model
+# Jupyter Notebook script to train MLP sinewave locally and save the model
 
 ```
 import struct
